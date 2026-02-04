@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background: url("bg.png") no-repeat center center fixed;
+    background-size: cover;
+    transition: 0.3s;
+}
+
+/* Overlay for readability */
+.overlay {
+    background: rgba(255, 255, 255, 0.85);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Dark mode overlay */
+body.dark .overlay {
+    background: rgba(0, 0, 0, 0.75);
+}
+
+.timer-box {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    width: 100%;
+    max-width: 350px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Dark mode timer box */
+body.dark .timer-box {
+    background: rgba(30, 30, 30, 0.95);
+    color: white;
+}
+
+#display {
+    font-size: 3rem;
+    margin: 20px 0;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.toggle {
+    margin-top: 15px;
+    width: 100%;
+}
+
+/* Light mode buttons */
+body.light button {
+    background: #ff8fab;
+    color: white;
+}
+
+/* Dark mode buttons */
+body.dark button {
+    background: #444;
+    color: white;
+}
+
+/* Mobile friendly */
+@media (max-width: 480px) {
+    #display {
+        font-size: 2.5rem;
+    }
+}
